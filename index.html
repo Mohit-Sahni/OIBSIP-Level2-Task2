@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APJ Abdul Kalam - Tribute Page</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: #000;
+      color: white;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 140px 20px;
+      background: #000;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.7;
+    }
+
+    .play-btn {
+      margin: 40px auto 0;
+      width: 55px;
+      height: 55px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      transition: 0.2s;
+      font-size: 18px;
+    }
+
+    .play-btn:hover {
+      transform: scale(1.12);
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Quote Section */
+    .quote-section {
+      background: #fff;
+      color: #000;
+      padding: 60px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .quote-text {
+      font-size: 26px;
+      max-width: 420px;
+      line-height: 1.4;
+      font-weight: 600;
+    }
+
+    .quote-image img {
+      width: 350px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    /* Biography Section */
+    .biography {
+      padding: 80px 60px;
+      background: #000;
+    }
+
+    .biography h2 {
+      font-size: 38px;
+      margin-bottom: 20px;
+    }
+
+    .biography p {
+      line-height: 1.9;
+      font-size: 18px;
+      opacity: 0.9;
+      max-width: 900px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      opacity: 0.7;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .quote-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .quote-text {
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>APJ Abdul Kalam</h1>
+    <p>1931 – 2015</p>
+
+    <div class="play-btn">▶</div>
+  </div>
+
+  <!-- Quote Section -->
+  <div class="quote-section">
+    <div class="quote-text">
+      “Dream is not that which you see while sleeping,  
+      it is something that does not let you sleep.”
+    </div>
+
+    <div class="quote-image">
+      <img 
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6e/A._P._J._Abdul_Kalam.jpg"
+        alt="APJ Abdul Kalam">
+    </div>
+  </div>
+
+  <!-- Biography Section -->
+  <div class="biography">
+    <h2>Biography</h2>
+
+    <p>
+      Avul Pakir Jainulabdeen Abdul Kalam, popularly known as the “Missile Man of India,”
+      was an Indian aerospace scientist and the 11th President of India from 2002 to 2007.
+      He played a crucial role in India's Pokhran-II nuclear tests in 1998, establishing
+      India as a global nuclear power.
+      <br><br>
+      Kalam worked with DRDO and ISRO, contributing to the development of ballistic missiles
+      and launch vehicle technology. He received India's highest civilian honour, the Bharat Ratna.
+      Known for his simplicity, wisdom, and dedication to youth, Kalam inspired millions through
+      his books, speeches, and vision for a developed India.
+      <br><br>
+      His legacy continues to motivate students, innovators, and dreamers across the world.
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    Made with ❤️ by Mohit Sahni
+  </div>
+
+</body>
+</html>
